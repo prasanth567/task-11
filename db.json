@@ -1,0 +1,18 @@
+{
+  "employees": [
+    {
+      "id": "1",
+      "name": "Alice Johnson",
+      "designation": "Software Engineer",
+      "email": "alice.johnson@example.com",
+      "department": "Development"
+    },
+    {
+      "id": "2",
+      "name": "Bob Smith",
+      "designation": "UI/UX Designer",
+      "email": "bob.smith@example.com",
+      "department": "Design"
+    }
+  ]
+}
